@@ -1,0 +1,156 @@
+
+:root {
+    --primary-blue: #2B59FF;
+    --dark-blue: #0B1134;
+    --text-gray: #6B7280;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body { background: #fff; overflow-x: hidden; }
+
+/* Navbar */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 8%;
+}
+.nav-links { display: flex; list-style: none; gap: 30px; }
+.nav-links a { text-decoration: none; color: #444; font-size: 14px; }
+.btn-blue { background: var(--primary-blue); color: white; padding: 10px 20px; border-radius: 6px; text-decoration: none; border: none; cursor: pointer; }
+
+/* Hero */
+.hero { text-align: center; padding: 60px 8% 0; }
+.hero h1 { font-size: 56px; color: var(--dark-blue); font-weight: 800; line-height: 1.1; }
+.hero h1 span { color: var(--primary-blue); }
+.hero p { color: var(--text-gray); margin: 20px 0; font-size: 18px; }
+.hero-btns { display: flex; justify-content: center; gap: 15px; margin-bottom: 50px; }
+.btn-outline { background: white; border: 1px solid #ddd; padding: 10px 20px; border-radius: 6px; cursor: pointer; }
+.hero-image img { width: 100%; max-width: 1000px; box-shadow: 0 20px 50px rgba(0,0,0,0.1); border-radius: 12px; }
+
+/* Partners */
+.partners { text-align: center; padding: 60px 8%; border-bottom: 1px solid #eee; }
+.partners p { color: var(--text-gray); font-size: 14px; margin-bottom: 30px; }
+.logos { display: flex; justify-content: space-around; font-weight: 800; font-size: 22px; color: #333; opacity: 0.6; }
+
+/* Features */
+.features { padding: 100px 10%; }
+.feature-header { text-align: center; max-width: 700px; margin: 0 auto 80px; }
+.f-row { display: flex; align-items: center; gap: 80px; margin-bottom: 120px; }
+.f-row.reverse { flex-direction: row-reverse; }
+.f-text { flex: 1; }
+.f-text h3 { font-size: 38px; color: var(--dark-blue); margin-bottom: 20px; }
+.f-img { flex: 1; position: relative; }
+.f-img img { width: 100%; border-radius: 12px; position: relative; z-index: 2; }
+
+/* Blobs */
+.blob-cyan { position: absolute; top: -20px; left: -20px; width: 80px; height: 80px; background: #A5F3E4; border-radius: 50%; z-index: 1; clip-path: circle(50% at 0% 50%); }
+.blob-orange { position: absolute; bottom: -20px; right: -20px; width: 100px; height: 60px; background: #FF9F1C; border-radius: 0 0 100px 0; z-index: 1; }
+
+/* Testimonials */
+.testimonials { background: #F9FAFB; padding: 100px 10%; text-align: center; }
+.t-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 50px; }
+.t-card { background: white; padding: 25px; border-radius: 12px; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+.t-user { margin-bottom: 10px; display: block; }
+.t-user span { color: var(--text-gray); font-size: 13px; display: block; }
+/* --- Main Footer Styles --- */
+.main-footer {
+    background-color: #0b1134; /* To'q ko'k fon */
+    color: #ffffff;
+    padding: 80px 10% 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.footer-brand {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-brand .logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.footer-brand p {
+    color: #9ca3af; /* Och kulrang matn */
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Ijtimoiy tarmoq belgilari */
+.social-icons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a img {
+    width: 24px;
+    height: 24px;
+    filter: invert(1); /* Ikonkalarni oq rangga o'tkazish */
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.social-icons a:hover img {
+    opacity: 1;
+}
+
+/* Linklar ustunlari */
+.footer-links {
+    flex: 2;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-links h4 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #9ca3af;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #2b59ff; /* Moviy rangga o'zgarishi */
+}
+
+/* Footerning eng pasti */
+.footer-bottom {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+/* Footer CTA */
+.footer-cta { background: var(--dark-blue); padding: 80px 10%; text-align: center; color: white; position: relative; overflow: hidden; }
+.cta-box { position: relative; z-index: 2; }
+.input-group { margin-top: 30px; display: flex; justify-content: center; gap: 10px; }
+.input-group input { padding: 15px; width: 350px; border-radius: 6px; border: none; }
+.input-group button { background: var(--primary-blue); color: white; border: none; padding: 15px 30px; border-radius: 6px; cursor: pointer; }
+.circle-top { position: absolute; top: -50px; left: 10%; width: 150px; height: 150px; background: #FF9F1C; border-radius: 50%; z-index: 1; opacity: 0.8; }
